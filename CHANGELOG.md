@@ -1,5 +1,18 @@
 # Changelog
 
+## [0.8.1](https://github.com/mikemrm/masscan-exporter/compare/v0.8.0...v0.8.1) (2026-12-23)
+
+
+### Bug Fixes
+
+* **deps:** update module github.com/adhocore/gronx to v1.20.17 ([#60](https://github.com/mikemrm/masscan-exporter/issues/60)) ([1588750](https://github.com/mikemrm/masscan-exporter/commit/15887500ccbf077ff10b7531e7d7ae69c63a2b82))
+* **deps:** update module github.com/adhocore/gronx to v1.20.3 ([#52](https://github.com/mikemrm/masscan-exporter/issues/52)) ([d1e45fd](https://github.com/mikemrm/masscan-exporter/commit/d1e45fdd3767e366ccbe7a124d324b1fdc6cf0c4))
+* **deps:** update module github.com/go-viper/mapstructure/v2 to v2.6.0 ([#67](https://github.com/mikemrm/masscan-exporter/issues/67)) ([a4c3067](https://github.com/mikemrm/masscan-exporter/commit/a4c3067220a0c83fd2a438ecfe908072a0c0b712))
+* **deps:** update module github.com/prometheus/client_golang to v1.24.1 ([#51](https://github.com/mikemrm/masscan-exporter/issues/51)) ([dbe866f](https://github.com/mikemrm/masscan-exporter/commit/dbe866fd4d9a631603774c1201c1353feff676f3))
+* **deps:** update module github.com/prometheus/client_golang to v1.25.0 ([#61](https://github.com/mikemrm/masscan-exporter/issues/61)) ([6f910f3](https://github.com/mikemrm/masscan-exporter/commit/6f910f3708c04b4f19930166cfb3535757854de5))
+* **deps:** update module github.com/rs/zerolog to v1.35.1 ([#54](https://github.com/mikemrm/masscan-exporter/issues/54)) ([b065ae7](https://github.com/mikemrm/masscan-exporter/commit/b065ae7c7b900371c7b03d909a362b35e68139b0))
+* **deps:** update module github.com/stretchr/testify to v1.12.1 ([#55](https://github.com/mikemrm/masscan-exporter/issues/55)) ([693cf6b](https://github.com/mikemrm/masscan-exporter/commit/693cf6bbbafb7b2b0477200e24fb0ddc514e3c12))
+
 ## [0.8.0](https://github.com/mikemrm/masscan-exporter/compare/v0.7.0...v0.8.0) (2026-01-18)
 
 
