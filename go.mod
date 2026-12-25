@@ -3,7 +3,7 @@ module github.com/mikemrm/masscan-exporter
 go 1.27.5
 
 require (
-	github.com/adhocore/gronx v1.20.17
+	github.com/adhocore/gronx v1.20.18
 	github.com/go-viper/mapstructure/v2 v2.6.0
 	github.com/prometheus/client_golang v1.25.0
 	github.com/rs/zerolog v1.35.1
